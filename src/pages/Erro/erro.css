@@ -1,0 +1,19 @@
+.not-found{
+    width: 100%;
+    display: flex;
+    align-items: center;
+    flex-direction: column;
+    margin-top: 30px;
+}
+
+.not-found h1{
+    font-size: 60px;
+}
+
+.not-found a{
+    background-color: red;
+    text-decoration: none;
+    color: black;
+    padding: 5px 15px;
+    margin-top: 14px;
+}

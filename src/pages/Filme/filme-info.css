@@ -1,0 +1,61 @@
+.filme-inf{
+    max-width: 800px;
+    display: flex;
+    justify-content: center;
+    flex-direction: column;
+    gap: 10px;
+    margin: 15px auto;
+}
+
+
+.filme-inf img{
+    width: 100%;
+    height: 390px;
+    object-fit: cover;
+    border-radius: 5px;
+    margin-bottom: 5px;
+}
+
+.filme-inf h3{
+    font-size: 23px;
+}
+
+.filme-inf span{
+    font-weight: 100;
+}
+
+
+
+.filme-inf-btn button{
+    font-size: 20px;
+    margin-right: 10px;
+    background-color: rgb(56, 54, 54);
+    color: red;
+    outline: none;
+    cursor: pointer;
+    border: none;
+    padding: 4px 16px;
+    transition: all 0.4s;
+    border-radius: 3px;
+}
+
+.filme-inf-btn a{
+    text-decoration: none;
+    color: red;
+    transition: all 0.4s;
+}
+
+
+
+.filme-inf-btn button:hover{
+    background-color: red;
+    color: black;
+}
+
+.filme-inf-btn a:hover{
+    background-color: red;
+    color: black;
+}
+
+
+
